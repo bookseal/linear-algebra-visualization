@@ -1,4 +1,4 @@
-FROM manimcommunity/manim:latest
+FROM manimcommunity/manim:v0.22.1
 
 # Switch to root to install dependencies
 USER root
@@ -11,7 +11,7 @@ RUN apt-get update && apt-get install -y \
 
 # Copy requirements and install python dependencies
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN python -m pip install --no-cache-dir -r requirements.txt
 
 # Create app directory and set permissions
 WORKDIR /app
