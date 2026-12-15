@@ -4,11 +4,10 @@
 
 <div align="center">
 
-## 🌐 [viz.bit-habit.com](https://viz.bit-habit.com) — Live Now
+## 🌐 [Live Demo — Streamlit Community Cloud](https://linear-algebra-visualization-bookseal.streamlit.app/)
 
-[![Live](https://img.shields.io/badge/status-live-brightgreen)](https://viz.bit-habit.com)
-[![Platform](https://img.shields.io/badge/platform-OCI%20Ampere%20A1-orange)](https://viz.bit-habit.com)
-[![k3s](https://img.shields.io/badge/infra-k3s%20%28in%20progress%29-blue)](https://viz.bit-habit.com)
+[![Live](https://img.shields.io/badge/status-live-brightgreen)](https://linear-algebra-visualization-bookseal.streamlit.app/)
+[![Platform](https://img.shields.io/badge/platform-Streamlit%20Community%20Cloud-red)](https://linear-algebra-visualization-bookseal.streamlit.app/)
 
 </div>
 
@@ -118,11 +117,10 @@ flowchart TD
 
 | Component | Detail | Purpose |
 |-----------|--------|---------|
-| **Server** | OCI Ampere A1 (ARM64) | Cost-efficient rendering node |
-| **Container** | Docker Compose | Bundles ffmpeg, pango, Manim dependencies |
+| **Hosting** | Streamlit Community Cloud | Public live demo |
 | **Frontend** | Streamlit | Interactive UI for matrix input & video playback |
-| **Renderer** | Manim CE 480p15 | On-demand math animation generation |
-| **Orchestration** | **k3s** *(in progress)* | Lightweight Kubernetes for multi-node scaling |
+| **Renderer** | Manim CE 0.22.1 at 480p15 | On-demand math animation generation |
+| **Local development** | Docker Compose | Run the app locally with its rendering dependencies |
 
 ---
 
